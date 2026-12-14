@@ -24,11 +24,11 @@ jobs:
         run: chmod +x gradlew
 
       - name: 编译 Debug Kotlin
-        run: ./gradlew --no-daemon --no-configuration-cache :app:compileDebugKotlin :app:compileDebugUnitTestKotlin
+        run: ./gradlew --no-daemon --no-configuration-cache --build-cache :app:compileDebugKotlin :app:compileDebugUnitTestKotlin
 
       - name: 运行自动任务相关单元测试
         run: >-
-          ./gradlew --no-daemon --no-configuration-cache :app:testDebugUnitTest
+          ./gradlew --no-daemon --no-configuration-cache --build-cache :app:testDebugUnitTest
           --tests "io.github.mangi.nexo.fork.tasks.AutomationDeliveryTest"
           --tests "io.github.mangi.nexo.fork.tasks.AutomationDeliveryDaoTest"
           --tests "io.github.mangi.nexo.fork.tasks.ProactiveInboxAndMigrationTest"
