@@ -34,6 +34,8 @@ jobs:
           --tests "io.github.mangi.nexo.fork.tasks.ProactiveInboxAndMigrationTest"
           --tests "io.github.mangi.nexo.fork.tasks.WorkflowEngineTest"
           --tests "io.github.mangi.nexo.fork.tasks.HybridAutomationEngineTest"
+          --tests "io.github.mangi.nexo.agent.tool.AgentToolRequirementsTest"
+          --tests "io.github.mangi.nexo.agent.capability.ConfiguredCapabilitiesTest"
 
       - name: 上传 schema
         if: always()
